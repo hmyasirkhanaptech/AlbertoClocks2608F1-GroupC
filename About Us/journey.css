@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    background-color: #080808;
+    color: white;
+    font-family: Georgia, serif;
+}
+/* JOURNEY SECTION */
+.journey{
+    background-image: url("images/journey-watch.png");
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    /* padding: 35px; */
+}
+.journey-text{
+    width: 52%;
+    text-align: center;
+    padding: 35px;
+}
+.gold-line{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    color: #efbd68;
+    font-size: 24px;
+    letter-spacing: 6px;
+}
+.gold-line span{
+    width: 90px;
+    height: 2px;
+    background: #d4a34f;
+}
+.journey-text h1{
+    font-size: 80px;
+    font-weight: bold;
+    color: #f5e8d5;
+    line-height: 1.05;
+    margin: 25px 0;
+}
+.journey-text p{
+    font-size: 25px;
+    line-height: 1.4;
+    color: #f5e8d5;
+}
+
+/* FEATURE SECTION */
+.features{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    background: #080808;
+    padding: 30px 5%;
+}
+.feature-box{
+    flex: 1;
+    text-align: center;
+    padding: 10px 20px;
+    border-right: 1px solid #d4a34f;
+}
+.feature-box:last-child{
+    border-right: none;
+}
+.feature-box i{
+    font-size: 50px;
+    color: #efbd68;
+}
+.feature-box h3{
+    color: #efbd68;
+    font-size: 30px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+.feature-box p{
+    font-size: 21px;
+    color: white;
+}
+
+/* BACK BUTTON */
+.button-area{
+    text-align: center;
+    padding: 10px 0 30px;
+}
+.back-btn{
+    display: inline-block;
+    border: 2px solid #efbd68;
+    border-radius: 30px;
+    padding: 12px 30px;
+    color: #efbd68;
+    text-decoration: none;
+    font-size: 20px;
+    transition: 0.3s;
+}
+.back-btn:hover{
+    background: #efbd68;
+    color: black;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px){
+.journey{
+    justify-content: center;
+    background-position: left;
+}
+.journey-text{
+    width: 100%;
+    background: rgba(0, 0, 0, 0.7);
+}
+.journey-text h1{
+    font-size: 45px;
+}
+.journey-text p{
+    font-size: 18px;
+}
+.features{
+    flex-direction: column;
+}
+.feature-box{
+    border-right: none;
+    border-bottom: 1px solid #d4a34f;
+}
+}

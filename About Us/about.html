@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg ">
+
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="#">
+                <h2 class="brand-logo">
+                    <i class="bi bi-clock-history"></i>
+                    ALBERTO
+                    <span>Watch</span>
+                </h2>
+            </a>
+
+
+            <div class="visitor-counter">
+
+                <i class="fa-solid fa-eye "></i>
+
+                <div class="visitor-info">
+                    <h6>Visitors</h6>
+                    <span id="visitorCount">0</span>
+                </div>
+
+            </div>
+
+
+            <div class="nav-icons">
+
+                <div class="search-box">
+                    <i class="bi bi-search"></i>
+
+                    <form class="search-form">
+                        <input type="text" placeholder="Search here...">
+                        <button type="submit">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </form>
+                </div>
+
+                <div>
+
+                    <a href="javascript:void(0)" class="nav-link cart-icon" data-bs-toggle="modal"
+                        data-bs-target="#cartModal">
+
+                        <i class="bi bi-cart"></i>
+                        <span id="cartCount">0</span>
+
+                    </a>
+                </div>
+
+            </div>
+
+
+            <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon "></span>
+            </button>
+
+
+            <div class="collapse navbar-collapse  " id="navbarSupportedContent">
+
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="../source/index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="../Contact Us/contact.html"> Contact </a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="../Our Services/services.html" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Services
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="../Our Services/services.html">Repair & Maintenance</a>
+                            </li>
+                            <li><a class="dropdown-item" href="../Our Services/services.html">Sales and purchase</a>
+                            </li>
+                            <li><a class="dropdown-item" href="../Our Services/services.html">Customer Support</a></li>
+                            <li><a class="dropdown-item" href="../Our Services/services.html">Multi-Brand watch
+                                    sales</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="../source/index.html#WatchContainer"> Collection</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="../source/index.html#gallery"> Gallery</a>
+                    </li>
+
+
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Brands
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Michael Kors </a></li>
+                            <li><a class="dropdown-item" href="#">Rolex</a></li>
+                            <li><a class="dropdown-item" href="#">Citizen Eco-Drive</a></li>
+                            <li><a class="dropdown-item" href="#">Bulove</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+
+    </nav>
+
+
+    <!-- ABOU HERO SECTION -->
+
+   <section class="about-hero">
+
+    <div class="container">
+            <h1>About Us</h1>
+            <div class="breadcrumb">
+                <a href="../source/index.html" class="home-link"><span><i class="bi bi-house-door-fill"></i>Home</span></a>
+                <!-- <span><i class="bi bi-house-door-fill"></i>Home</span> -->
+                <i class="bi bi-chevron-right"></i>
+                
+            </div>
+        </div>
+   </section>
+
+        
+
+
+        <!-- ABOUT CONTENT SECTION -->
+
+        <section class="about-section">
+
+            <div class="container">
+                <div class="about-content">
+
+                    <!-- WATCH IMAGE -->
+                    <div class="about-image">
+                        <img src="./images/style-watch.png" alt="Alberto Luxury Watch">
+                    </div>
+
+                    <!-- ABOUT TEXT -->
+                    <div class="about-text">
+                        <span class="small-heading">OUR STORY</span>
+                        <h2>About Alberto Clocks</h2>
+                        <p>Alberto Clocks is more than just a watch brand
+                            It's a symbol of style, percision and timeless elegance.
+                            We believe a watch is not just a timepiece, but a reflection of your personality and taste.
+                        </p>
+                        <p>With a passion for quality and design, Alberto offers a wide range of premium watches from
+                            the world's most trusted brands.
+                            Weather you prefer a classic look or a modern style, we have the perfect watch for you. </p>
+                        <a href="journey.html" class="discover-btn">Discover more
+                            <i class="bi bi-chevron-right"></i>
+                        </a>
+                    </div>
+
+                    <!-- FEATURE -->
+                    <div class="about-features">
+                        <div class="features">
+                            <i class="bi bi-gem"></i>
+                            <div class="features-text">
+                                <h4>Premium Quality</h4>
+                                <p>Built to last</p>
+                            </div>
+                        </div>
+                        <div class="features">
+                            <i class="bi bi-shield-check"></i>
+                            <div class="features-text">
+                                <h4>Trusted Brand</h4>
+                                <p>Shop with confidence</p>
+                            </div>
+                        </div>
+                        <div class="features">
+                            <i class="bi bi-headset"></i>
+                            <div class="features-text">
+                                <h4>Dedicated Support</h4>
+                                <p>We're here to help</p>
+                            </div>
+                        </div>
+                        <div class="features">
+                            <i class="bi bi-truck"></i>
+                            <div class="features-text">
+                                <h4>Fast Delivery</h4>
+                                <p>Across Pakistan</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- STATISTICS SECTION -->
+                <div class="about-stats">
+                    <div class="stat">
+                        <i class="bi bi-people-fill"></i>
+                        <div>
+                            <h3>50k+</h3>
+                            <p>Happy Customer</p>
+                        </div>
+                    </div>
+                    <div class="stat">
+                        <i class="bi bi-trophy-fill"></i>
+                        <div>
+                            <h3>10+</h3>
+                            <p>Year of Excellence</p>
+                        </div>
+                    </div>
+                    <div class="stat">
+                        <i class="bi bi-watch"></i>
+                        <div>
+                            <h3>1000+</h3>
+                            <p>Premium Watches</p>
+                        </div>
+                    </div>
+                    <div class="stat">
+                        <i class="bi bi-star-fill"></i>
+                        <div>
+                            <h3>4.8/5</h3>
+                            <p>Customer Rating</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            </div>
+            
+        </section>
+
+    
+
+
+    <!-- footer -->
+    <footer class="alberto-footer">
+
+        <div class="container">
+
+            <div class="row gy-5">
+
+                <div class="col-lg-4 col-md-6">
+
+                    <h2 class="brand-logo">
+                        <i class="bi bi-clock-history"></i>
+                        ALBERTO
+                        <span>WATCH</span>
+                    </h2>
+
+                    <p class="brand-text">
+                        More Than Just a Watch,
+                        A Statement of Elegance.
+
+                        Discover timeless style and
+                        premium watches designed
+                        for every special moment.
+                    </p>
+
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com" target="_blank" aria-label="Facebook"><i
+                                class="bi bi-facebook"></i></a>
+                        <a href="https://www.instagram.com" target="_blank" aria-label="Instagram"><i
+                                class="bi bi-instagram"></i></a>
+                        <a href="https://www.twitter.com" target="_blank" aria-label="Twitter"><i
+                                class="bi bi-twitter-x"></i></a>
+                        <a href="https://www.YouTube.com" target="_blank" aria-label="YouTube"><i
+                                class="bi bi-youtube"></i></a>
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-2 col-md-6">
+
+                    <h4>Quick Links</h4>
+
+                    <ul class="footer-links">
+                        <li><a href="../source/index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="../Contact Us/contact.html">Contact Us</a></li>
+                        <li><a href="../Our Services/services.html">Services</a></li>
+                        <li><a href="../source/index.html#WatchContainer">Collection</a></li>
+
+                    </ul>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-6">
+
+                    <h4>Customer Care</h4>
+
+                    <ul class="footer-links">
+                        <li><a href="../Customer Care/customer.html">My Account</a></li>
+                        <li><a href="../Customer Care/customer.html">Order Tracking</a></li>
+                        <li><a href="../Customer Care/customer.html">Shipping Policy</a></li>
+                        <li><a href="../Customer Care/customer.html">Return Policy</a></li>
+                        <li><a href="../Customer Care/customer.html">Privacy Policy</a></li>
+                    </ul>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="store-locator">
+
+                        <h5>STORE LOCATOR</h5>
+
+                        <p>
+                            Find an Alberto Watch store near you.
+                        </p>
+
+                        <div class="locator-box">
+                            <input type="text" id="storeCity" placeholder="Enter your city">
+
+                            <button onclick="findStore()">
+                                <i class="bi bi-search"></i>
+                            </button>
+                        </div>
+
+                        <button class="find-store-btn" onclick="findStore()">
+                            FIND A STORE
+                        </button>
+
+                    </div>
+                </div>
+
+
+                <div class="col-lg-3 col-md-6">
+
+                    <h4>Newsletter</h4>
+
+                    <p class="newsletter-text">
+                        Subscribe to receive updates
+                        about our latest collections.
+                    </p>
+
+                    <form class="newsletter-form"
+                        onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
+
+                        <input type="email" placeholder="Enter your email" required>
+
+                        <button type="submit">
+                            <i class="bi bi-send-fill"></i>
+                        </button>
+
+                    </form>
+
+                    <div class="contact-info">
+                        <p><i class="bi bi-envelope"></i>
+                            <a href="mailto:" class="contact-email"> info@albertowatch.com</a>
+                        </p>
+
+                        <p><i class="bi bi-telephone"></i>
+                            +92 300 1234567</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <section class="info-ticker ">
+
+                <div class="ticker-content">
+
+                    <div class="ticker-item">
+                        <i class="fa-regular fa-calendar"></i>
+                        <span>Date:</span>
+                        <span id="currentDate">Loading...</span>
+                    </div>
+
+                    <div class="ticker-item">
+                        <i class="fa-regular fa-clock"></i>
+                        <span>Time:</span>
+                        <span id="currentTime">Loading...</span>
+                    </div>
+
+                    <div class="ticker-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Location:</span>
+                        <span id="userLocation">Detecting...</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 Alberto Watch.
+                    All Rights Reserved.
+                </p>
+
+                <p>
+                    Designed with
+                    by Alberto Watch
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+    <script src="../js/script.js"></script>
+
+
+</body>
+
+</html>

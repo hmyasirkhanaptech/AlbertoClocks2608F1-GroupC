@@ -1,0 +1,959 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ALBERTO WATCH</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!--  CSS -->
+    <link rel="stylesheet" href="../css/index.css">
+</head>
+
+<body>
+    <!-- navbar -->
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="#">
+                <h2 class="brand-logo">
+                    <i class="bi bi-clock-history"></i>
+                    ALBERTO
+                    <span>Watch</span>
+                </h2>
+            </a>
+
+
+            <div class="visitor-counter">
+
+                <i class="fa-solid fa-eye "></i>
+
+                <div class="visitor-info">
+                    <h6>Visitors</h6>
+                    <span id="visitorCount">0</span>
+                </div>
+
+            </div>
+
+
+            <div class="nav-icons">
+
+                <div class="search-box">
+                    <i class="bi bi-search"></i>
+
+                    <form class="search-form">
+                        <input type="text" placeholder="Search here...">
+                        <button type="submit">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </form>
+                </div>
+
+                <div>
+
+                    <a href="javascript:void(0)" class="nav-link cart-icon" data-bs-toggle="modal"
+                        data-bs-target="#cartModal">
+
+                        <i class="bi bi-cart"></i>
+                        <span id="cartCount">0</span>
+
+                    </a>
+                </div>
+
+            </div>
+
+
+            <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon "></span>
+            </button>
+
+
+            <div class="collapse navbar-collapse  " id="navbarSupportedContent">
+
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="../source/index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="../About Us/about.html">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="../Contact Us/contact.html"> Contact </a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="../Our Services/services.html" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Services
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="../Our Services/services.html">Repair & Maintenance</a>
+                            </li>
+                            <li><a class="dropdown-item" href="../Our Services/services.html">Sales and purchase</a>
+                            </li>
+                            <li><a class="dropdown-item" href="../Our Services/services.html">Customer Support</a></li>
+                            <li><a class="dropdown-item" href="../Our Services/services.html">Multi-Brand watch
+                                    sales</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#WatchContainer"> Collection</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gallery"> Gallery</a>
+                    </li>
+
+
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Brands
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#brand-section">Michael Kors </a></li>
+                            <li><a class="dropdown-item" href="#brand-section">Rolex</a></li>
+                            <li><a class="dropdown-item" href="#brand-section">Citizen Eco-Drive</a></li>
+                            <li><a class="dropdown-item" href="#brand-section">Bulove</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="visitor-counter">
+
+          
+                <div class="visitor-info">
+      
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </nav>
+
+
+    <!-- hero section -->
+
+    <section>
+
+        <div id="demo" class="carousel slide" data-bs-ride="carousel">
+
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+            </div>
+
+            <div class="carousel-inner ">
+
+                <div class="carousel-item active ">
+
+                    <img src="../Images/hero img1.png" alt="Alberto watch" class="d-block w-100  ">
+
+                    <div class="carousel-caption custom-caption">
+
+                        <h1>TIMELESS <span>ELEGANCE</span></h1>
+
+                        <p>
+                            Discover the beauty of timeless luxury.
+                            Experience premium quality and classic style
+                            with Alberto Watch.
+                        </p>
+
+                        <a href="#WatchContainer" class="btn gold-btn">
+                            EXPLORE COLLECTION
+                        </a>
+
+                    </div>
+                </div>
+
+
+                <div class="carousel-item">
+                    <img src="../Images/hero img2.png" alt="Alberto watch" class="d-block w-100 ">
+                    <div class="carousel-caption custom-caption">
+
+                        <h1>CLASSIC <span>STYLE</span></h1>
+
+                        <p>
+                            A perfect combination of elegance,
+                            beauty and timeless design.
+                        </p>
+
+                        <a href="#WatchContainer" class="btn gold-btn">
+                            SHOP NOW
+                        </a>
+
+                    </div>
+                </div>
+
+
+                <div class="carousel-item">
+                    <img src="../Images/hero img3.png" alt="Alberto watch" class="d-block w-100 ">
+                    <div class="carousel-caption custom-caption">
+
+                        <h1>YOUR TIME <span>YOUR STYLE</span></h1>
+
+                        <p>
+                            Make every moment special with our
+                            exclusive luxury watch collection.
+                        </p>
+
+                        <a href="#WatchContainer" class="btn gold-btn">
+                            VIEW COLLECTION
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+
+    </section>
+
+
+    <!-- categories-section -->
+
+    <section class="categories-section">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <p class="small-heading">EXPLORE OUR COLLECTION</p>
+                <h2 class="main-heading">WATCH CATEGORIES</h2>
+                <p class="category-description">
+                    Discover timeless elegance with our exclusive watch collection.
+                </p>
+            </div>
+
+
+            <div class="category-buttons text-center mb-5 ">
+
+                <button type="button" class="category-btn active" data-filter="all">
+                    All Watches
+                </button>
+
+                <button type="button" class="category-btn" data-filter="men">
+                    Men
+                </button>
+
+                <button type="button" class="category-btn" data-filter="women">
+                    Women
+                </button>
+
+                <button type="button" class="category-btn" data-filter="luxury">
+                    Luxury
+                </button>
+
+                <button type="button" class="category-btn" data-filter="vintage">
+                    Vintage
+                </button>
+
+
+                <button type="button" class="category-btn" data-filter="smart">
+                    Smart
+                </button>
+
+                <button type="button" class="category-btn" data-filter="clocks">
+                    Clock
+                </button>
+
+            </div>
+
+
+            <div class="container" id="WatchContainer">
+
+                <div class=" row " id="products">
+                </div>
+
+                <!-- <div class="col-lg-3 col-md-6 col-sm-12">
+                    <div class="product-card">
+
+                        <img src="images/watch1.jpg" alt="Luxury Watch">
+                         <div class="product-info">
+                            <h5>Luxury Smart Watch</h5>
+                            <p>Modern Design</p>
+                            <h6>Rs. 25,000</h6>
+                            <button class="buy-btn">
+                                View Details
+                            </button>
+
+                        </div>
+                    </div>
+                </div> -->
+
+            </div>
+
+
+
+
+            <!-- BRAND COLLECTION SECTION -->
+
+            <section class="brand-section" id="brand-section">
+
+                <div class="container">
+
+                    <div class="text-center mb-4">
+
+                        <p class="small-heading">
+                            EXPLORE PREMIUM BRANDS
+                        </p>
+
+                        <h2 class="main-heading">
+                            OUR WATCH BRANDS
+                        </h2>
+
+                        <p class="category-description">
+                            Discover timeless elegance and exceptional craftsmanship
+                            with our collection of world-famous watch brands.
+                        </p>
+
+                    </div>
+
+                    <div class="brand-buttons">
+
+                        <button type="button" class="brand-btn active" data-brand-filter="all">
+
+                            All Brands
+
+                        </button>
+
+
+                        <button type="button" class="brand-btn" data-brand-filter="rolex">
+
+                            Rolex
+
+                        </button>
+
+
+                        <button type="button" class="brand-btn" data-brand-filter="michael-kors">
+
+                            Michael Kors
+
+                        </button>
+
+
+                        <button type="button" class="brand-btn" data-brand-filter="citizen">
+
+                            Citizen Eco-Drive
+
+                        </button>
+
+
+                        <button type="button" class="brand-btn" data-brand-filter="bulova">
+
+                            Bulova
+
+                        </button>
+
+                    </div>
+
+
+
+
+                    <div class="text-center mb-4">
+
+                        <h3 class="brand-product-heading">
+                            EXPLORE OUR EXCLUSIVE COLLECTION
+                        </h3>
+
+                        <p class="brand-product-description">
+                            Find your perfect timepiece from your favourite brand.
+                        </p>
+
+                    </div>
+
+
+                    <div class="row" id="brandProducts">
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+
+
+
+
+
+
+
+            <div class="modal fade" id="productModal" tabindex="-1">
+
+                <div class="modal-dialog modal-dialog-centered">
+
+                    <div class="modal-content product-popup">
+
+                        <button type="button" class="btn-close popup-close" data-bs-dismiss="modal">
+                        </button>
+
+                        <div class="modal-body">
+
+                            <div class="row align-items-center">
+
+                                <div class="col-md-6">
+
+                                    <img id="popupImage" src="" alt="Watch" class="popup-image">
+
+                                </div>
+
+                                <div class="col-md-6">
+
+                                    <h3 id="popupName"></h3>
+
+                                    <p id="popupBrand"></p>
+
+                                    <p id="popupDesc"></p>
+
+                                    <h4 id="popupPrice"></h4>
+
+                                    <button class="btn popup-cart-btn" id="popupCart">
+
+                                        Add To Cart
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+
+            <div class="modal fade" id="cartModal" tabindex="-1">
+
+                <div class="modal-dialog modal-dialog-centered">
+
+                    <div class="modal-content">
+
+                        <div class="modal-header">
+
+                            <h5 class="modal-title">
+                                My Shopping Cart
+                            </h5>
+
+                            <button type="button" class="btn-close" data-bs-dismiss="modal">
+                            </button>
+
+                        </div>
+
+                        <div class="modal-body">
+
+                            <div id="cartItems"></div>
+
+                            <hr>
+
+                            <h5>
+                                Total:
+                                Rs. <span id="cartTotal">0</span>
+                            </h5>
+
+                        </div>
+
+                        <div class="modal-footer">
+
+                            <button class="btn btn-dark" data-bs-dismiss="modal">
+                                Continue Shopping
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+        </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!--  TECHNOLOGY SECTION -->
+
+    <section class="alberto-technology">
+
+        <div class="container">
+
+            <div class="tech-title text-center">
+                <span>ALBERTO INNOVATION</span>
+                <h2>Technology & Innovation</h2>
+                <p>Discover the technology behind every Alberto watch.</p>
+            </div>
+
+            <div class="row align-items-center tech-row">
+
+                <div class="col-lg-6">
+                    <div class="tech-image">
+                        <img src="../Images/smart tech.png" alt="Smart Watch Technology">
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="tech-content">
+                        <span>01 / INNOVATION</span>
+                        <h2>Smart Technology</h2>
+
+                        <p>
+                            Experience the future of timekeeping with
+                            modern smart watch technology. Designed to
+                            connect style with innovation and make your
+                            everyday life more convenient.
+                        </p>
+
+                        <a href="#WatchContainer" class="tech-btn">
+                            Explore Collection
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+
+
+            <div class="row align-items-center tech-row">
+
+                <div class="col-lg-6 order-lg-2">
+                    <div class="tech-image">
+                        <img src="../Images/prinume watch.png" alt="Premium Watch Design">
+                    </div>
+                </div>
+
+                <div class="col-lg-6 order-lg-1">
+                    <div class="tech-content">
+                        <span>02 / CRAFTSMANSHIP</span>
+                        <h2>Premium Design</h2>
+
+                        <p>
+                            Every Alberto watch represents luxury,
+                            elegance and exceptional craftsmanship.
+                            Beautiful designs combined with premium
+                            finishing create a timeless appearance.
+                        </p>
+
+                        <a href="#WatchContainer" class="tech-btn">
+                            Explore Collection
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="row align-items-center tech-row">
+
+                <div class="col-lg-6">
+                    <div class="tech-image">
+                        <img src="../Images/pricious moment.png" alt="Precision Watch Movement">
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="tech-content">
+                        <span>03 / PRECISION</span>
+                        <h2>Precision Movement</h2>
+
+                        <p>
+                            Discover accurate timekeeping with
+                            carefully engineered watch movements.
+                            Alberto brings together performance,
+                            reliability and timeless elegance.
+                        </p>
+
+                        <a href="#WatchContainer" class="tech-btn">
+                            Explore Collection
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="row align-items-center tech-row">
+
+                <div class="col-lg-6 order-lg-2">
+                    <div class="tech-image">
+                        <img src="../Images/Luxury Timepieces_ Innovation in Motion (1).png" alt="Durable Watch">
+                    </div>
+                </div>
+
+                <div class="col-lg-6 order-lg-1">
+                    <div class="tech-content">
+                        <span>04 / QUALITY</span>
+                        <h2>Built To Last</h2>
+
+                        <p>
+                            Made with attention to quality and detail.
+                            Enjoy a combination of durable materials,
+                            comfortable design and lasting style
+                            for your everyday moments.
+                        </p>
+
+                        <a href="#WatchContainer" class="tech-btn">
+                            Explore Collection
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- GALLERY SECTION  -->
+
+    <section class="gallery-section" id="gallery">
+
+        <div class="container">
+
+            <div class="gallery-heading text-center">
+                <h2>Alberto <span>Gallery</span></h2>
+                <p>Discover the beauty of timeless elegance and luxury.</p>
+            </div>
+
+            <div class="gallery-filter text-center">
+
+                <button class="active" data-filter="all">All</button>
+                <button data-filter="men">Men</button>
+                <button data-filter="women">Women</button>
+                <button data-filter="luxury">Luxury</button>
+                <button data-filter="smart">Smart</button>
+                <button data-filter="sports">Sports</button>
+                <button data-filter="vintage">Vintage</button>
+                <button data-filter="clocks">Clock</button>
+
+            </div>
+
+
+            <div class="row g-4 gallery-container">
+
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="men">
+                    <div class="gallery-box">
+                        <img src="../Images/man's watch-1.jpg" alt="Men Watch">
+                        <div class="gallery-overlay">
+                            <h5>Classic Men Watch</h5>
+                            <p>Timeless Elegance</p>
+                            <button onclick="openGallery(this)">View Image</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="women">
+                    <div class="gallery-box">
+                        <img src="../Images/woman watch-1.jpg" alt="Women Watch">
+                        <div class="gallery-overlay">
+                            <h5>Elegant Women Watch</h5>
+                            <p>Beauty & Style</p>
+                            <button onclick="openGallery(this)">View Image</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="luxury">
+                    <div class="gallery-box">
+                        <img src="../Images/luxury watch-1.jpg" alt="Luxury Watch">
+                        <div class="gallery-overlay">
+                            <h5>Luxury Collection</h5>
+                            <p>Premium Experience</p>
+                            <button onclick="openGallery(this)">View Image</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="smart">
+                    <div class="gallery-box">
+                        <img src="../Images/smart watch-1.jpg" alt="Smart Watch">
+                        <div class="gallery-overlay">
+                            <h5>Smart Watch</h5>
+                            <p>Modern Technology</p>
+                            <button onclick="openGallery(this)">View Image</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="sports">
+                    <div class="gallery-box">
+                        <img src="../Images/sport watch-1.jpg" alt="Sports Watch">
+                        <div class="gallery-overlay">
+                            <h5>Sports Collection</h5>
+                            <p>Active Lifestyle</p>
+                            <button onclick="openGallery(this)">View Image</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="vintage">
+                    <div class="gallery-box">
+                        <img src="../Images/vintage watch-1.jpg" alt="Vintage Watch">
+                        <div class="gallery-overlay">
+                            <h5>Vintage Watch</h5>
+                            <p>Classic Memories</p>
+                            <button onclick="openGallery(this)">View Image</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="clocks">
+                    <div class="gallery-box">
+                        <img src="../Images/clock-1.jpg" alt="Vintage Watch">
+                        <div class="gallery-overlay">
+                            <h5>Vintage Watch</h5>
+                            <p>Classic Memories</p>
+                            <button onclick="openGallery(this)">View Image</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="modal fade" id="galleryModal" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content bg-dark">
+
+                    <button type="button" class="btn-close btn-close-white ms-auto m-3"
+                        data-bs-dismiss="modal"></button>
+
+                    <img src="" id="modalImage" class="img-fluid" alt="Gallery Preview">
+
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+
+    <!-- footer -->
+
+    <footer class="alberto-footer">
+
+        <div class="container">
+
+            <div class="row gy-5">
+
+                <div class="col-lg-4 col-md-6">
+
+                    <h2 class="brand-logo">
+                        <i class="bi bi-clock-history"></i>
+                        ALBERTO
+                        <span>WATCH</span>
+                    </h2>
+
+                    <p class="brand-text">
+                        More Than Just a Watch,
+                        A Statement of Elegance.
+
+                        Discover timeless style and
+                        premium watches designed
+                        for every special moment.
+                    </p>
+
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com" target="_blank" aria-label="Facebook"><i
+                                class="bi bi-facebook"></i></a>
+                        <a href="https://www.instagram.com" target="_blank" aria-label="Instagram"><i
+                                class="bi bi-instagram"></i></a>
+                        <a href="https://www.twitter.com" target="_blank" aria-label="Twitter"><i
+                                class="bi bi-twitter-x"></i></a>
+                        <a href="https://www.YouTube.com" target="_blank" aria-label="YouTube"><i
+                                class="bi bi-youtube"></i></a>
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-2 col-md-6">
+
+                    <h4>Quick Links</h4>
+
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="../About Us/about.html">About Us</a></li>
+                        <li><a href="../Contact Us/contact.html">Contact Us</a></li>
+                        <li><a href="../Our Services/services.html">Services</a></li>
+                        <li><a href=#WatchContainer>Collection</a></li>
+
+                    </ul>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-6">
+
+                    <h4>Customer Care</h4>
+
+                    <ul class="footer-links">
+                        <li><a href="../Customer Care/customer.html">My Account</a></li>
+                        <li><a href="../Customer Care/customer.html">Order Tracking</a></li>
+                        <li><a href="../Customer Care/customer.html">Shipping Policy</a></li>
+                        <li><a href="../Customer Care/customer.html">Return Policy</a></li>
+                        <li><a href="../Customer Care/customer.html">Privacy Policy</a></li>
+                    </ul>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="store-locator">
+
+                        <h5>STORE LOCATOR</h5>
+
+                        <p>
+                            Find an Alberto Watch store near you.
+                        </p>
+
+                        <div class="locator-box">
+                            <input type="text" id="storeCity" placeholder="Enter your city">
+
+                            <button onclick="findStore()">
+                                <i class="bi bi-search"></i>
+                            </button>
+                        </div>
+
+                        <button class="find-store-btn" onclick="findStore()">
+                            FIND A STORE
+                        </button>
+
+                    </div>
+                </div>
+
+
+                <div class="col-lg-3 col-md-6">
+
+                    <h4>Newsletter</h4>
+
+                    <p class="newsletter-text">
+                        Subscribe to receive updates
+                        about our latest collections.
+                    </p>
+
+                    <form class="newsletter-form"
+                        onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
+
+                        <input type="email" placeholder="Enter your email" required>
+
+                        <button type="submit">
+                            <i class="bi bi-send-fill"></i>
+                        </button>
+
+                    </form>
+
+                    <div class="contact-info">
+                        <p><i class="bi bi-envelope"></i>
+                            <a href="mailto:" class="contact-email"> info@albertowatch.com</a>
+                        </p>
+
+                        <p><i class="bi bi-telephone"></i>
+                            +92 300 1234567</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <section class="info-ticker ">
+
+                <div class="ticker-content">
+
+                    <div class="ticker-item">
+                        <i class="fa-regular fa-calendar"></i>
+                        <span>Date:</span>
+                        <span id="currentDate">Loading...</span>
+                    </div>
+
+                    <div class="ticker-item">
+                        <i class="fa-regular fa-clock"></i>
+                        <span>Time:</span>
+                        <span id="currentTime">Loading...</span>
+                    </div>
+
+                    <div class="ticker-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Location:</span>
+                        <span id="userLocation">Detecting...</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 Alberto Watch.
+                    All Rights Reserved.
+                </p>
+
+                <p>
+                    Designed with
+                    by Alberto Watch
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+    <script src="../js/script.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alberto Watches | Our Services</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="service.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="#">
+                <h2 class="brand-logo">
+                    <i class="bi bi-clock-history"></i>
+                    ALBERTO
+                    <span>Watch</span>
+                </h2>
+            </a>
+
+
+            <div class="visitor-counter">
+
+                <i class="fa-solid fa-eye "></i>
+
+                <div class="visitor-info">
+                    <h6>Visitors</h6>
+                    <span id="visitorCount">0</span>
+                </div>
+
+            </div>
+
+
+            <div class="nav-icons">
+
+                <div class="search-box">
+                    <i class="bi bi-search"></i>
+
+                    <form class="search-form">
+                        <input type="text" placeholder="Search here...">
+                        <button type="submit">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </form>
+                </div>
+
+                <div>
+
+                    <a href="javascript:void(0)" class="nav-link cart-icon" data-bs-toggle="modal"
+                        data-bs-target="#cartModal">
+
+                        <i class="bi bi-cart"></i>
+                        
+
+                    </a>
+                </div>
+
+            </div>
+
+
+            <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon "></span>
+            </button>
+
+
+            <div class="collapse navbar-collapse  " id="navbarSupportedContent">
+
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="../source/index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="../About Us/about.html">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="../Contact Us/contact.html"> Contact </a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="services.html" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Services
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="../Our Services/services.html">Repair & Maintenance</a>
+                            </li>
+                            <li><a class="dropdown-item" href="../Our Services/services.html">Sales and purchase</a>
+                            </li>
+                            <li><a class="dropdown-item" href="../Our Services/services.html">Customer Support</a></li>
+                            <li><a class="dropdown-item" href="../Our Services/services.html">Multi-Brand watch
+                                    sales</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="../source/index.html#WatchContainer"> Collection</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="../source/index.html#gallery"> Gallery</a>
+                    </li>
+
+
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Brands
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Michael Kors </a></li>
+                            <li><a class="dropdown-item" href="#">Rolex</a></li>
+                            <li><a class="dropdown-item" href="#">Citizen Eco-Drive</a></li>
+                            <li><a class="dropdown-item" href="#">Bulove</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+
+    </nav>
+
+    <header class="hero">
+        <div class="hero-text">
+            <p class="tag">OUR SERVICES</p>
+            <h1>More Than Just <span>Time</span></h1>
+            <p>At Alberto, we offer complete watch solutions - from repair to purchase,with trust and quality.</p>
+            <!-- <a href="#services" class="btn golden">Explore Our Services ></a> -->
+        </div>
+    </header>
+
+    <main id="services">
+        <h2>Our Services</h2>
+        <p class="sub">Everything you need for your favorite timepiece</p>
+
+        <section class="row" id="repair">
+            <img src="images/repair-watch.png" alt="Watch repair">
+            <div class="info">
+                <h3>Repair &amp; Maintenance</h3>
+                <p>Keep your watch in perfect condition with our expert repair amd maintenance services.</p>
+                <button class="btn dark" id="openBooking">Book a Service </button>
+            </div>
+        </section>
+
+        <section class="row sale-purchase" id="sale-purchase">
+            <img src="images/take-watch.png" alt="Watch sale and purchase">
+            <div class="info">
+                <h3>Sale &amp; Purchase</h3>
+                <p>Buy or sale your watch with confidence. We offer fair price and genuine deals.</p>
+                <a href="../source/index.html#gallery"><button class="btn dark"
+                        data-service="Repair and Maintenance">Get Started </button></a>
+            </div>
+        </section>
+
+        <section class="row" id="Multi-Brand">
+            <img src="images/buy-watch.png" alt="Multi brand atches">
+            <div class="info">
+                <h3>Multi brand Watches Sale</h3>
+                <p>Explore a wide range of top brands under one roof.</p>
+                <a href="../source/index.html#gallery"><button class="btn dark"
+                        data-service="Repair and Maintenance">Shop Brands </button></a>
+            </div>
+        </section>
+
+
+        <section class="row sale-purchase" id="support">
+            <img src="images/support-image.png" alt="Watch sale and purchase">
+            <div class="info">
+                <h3>Customer Support</h3>
+                <p>Our dedicated customer support team is here to assist you with all your watch-related
+                    inquiries,ensuring a seamless and luxurious experience.</p>
+                <a href="../Customer Care/customer.html" class="care-btn">Customer Care</a>
+                <!-- <button class="btn dark" data-service="Repair and Maintenance">Customer Care ></button> -->
+            </div>
+        </section>
+
+        <h2>Our Trusted Brands</h2>
+        <p class="sub">Premium Brands, One Place</p>
+        <div class="brands">
+            <div class="brand-card">
+                <img src="images/bulova-icon.jpg" alt="Bulova">
+                <h5>Bulova</h5>
+            </div>
+            <div class="brand-card">
+                <img src="images/MK-icon.jpg" alt="Michael Kors">
+                <h5>Michael Kors</h5>
+            </div>
+            <div class="brand-card">
+                <img src="images/citizen-icon.png" alt="Eco Drive">
+                <h5>Eco Drive</h5>
+            </div>
+            <div class="brand-card">
+                <img src="images/R-icon.jpeg" alt="Rolex">
+                <h5>Rolex</h5>
+            </div>
+        </div>
+    </main>
+
+    <section class="cta" id="contact">
+        <div>
+            <h2>Need Help or Have Any Query?</h2>
+            <p>Our term is here to assist you.</p>
+        </div>
+        <a href="../Contact Us/contact.html" class="btn gold">Contact Us </a>
+
+    </section>
+
+    <div class="booking-popup" id="bookingPopup">
+        <div class="booking-box">
+            <button type="button" class="close-booking" id="closeBooking">
+                &times;
+            </button>
+            <button type="button" id="openBooking"></button>
+            <h2>Book a service</h2>
+            <p>Schedule a service for your luxury watch.</p>
+
+            <form id="bookingForm">
+                <input type="text" placeholder="Full Name" required>
+                <input type="tel" placeholder="Phone Number" required>
+                <input type="text" placeholder="Watch Brand" required>
+
+                <select required>
+                    <option value=""> Select Service</option>
+                    <option>Watch Repair</option>
+                    <option>Maintenance</option>
+                    <option>Battery Replacement</option>
+                    <option>Strap Replacement</option>
+                </select>
+
+                <input type="date" required>
+                <textarea placeholder="Additional Message" rows="3"></textarea>
+                <button type="submit" class="confirm-btn">
+                    Confirm Booking
+                </button>
+            </form>
+        </div>
+    </div>
+
+
+    <footer class="alberto-footer">
+
+        <div class="container">
+
+            <div class="row gy-5">
+
+                <div class="col-lg-4 col-md-6">
+
+                    <h2 class="brand-logo">
+                        <i class="bi bi-clock-history"></i>
+                        ALBERTO
+                        <span>WATCH</span>
+                    </h2>
+
+                    <p class="brand-text">
+                        More Than Just a Watch,
+                        A Statement of Elegance.
+
+                        Discover timeless style and
+                        premium watches designed
+                        for every special moment.
+                    </p>
+
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com" target="_blank" aria-label="Facebook"><i
+                                class="bi bi-facebook"></i></a>
+                        <a href="https://www.instagram.com" target="_blank" aria-label="Instagram"><i
+                                class="bi bi-instagram"></i></a>
+                        <a href="https://www.twitter.com" target="_blank" aria-label="Twitter"><i
+                                class="bi bi-twitter-x"></i></a>
+                        <a href="https://www.YouTube.com" target="_blank" aria-label="YouTube"><i
+                                class="bi bi-youtube"></i></a>
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-2 col-md-6">
+
+                    <h4>Quick Links</h4>
+
+                    <ul class="footer-links">
+                        <li><a href="../source/index.html">Home</a></li>
+                        <li><a href="../About Us/about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="../Our Services/services.html">Services</a></li>
+                        <li><a href="../source/index.html#WatchContainer">Collection</a></li>
+
+                    </ul>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-6">
+
+                    <h4>Customer Care</h4>
+
+                    <ul class="footer-links">
+                        <li><a href="../Customer Care/customer.html">My Account</a></li>
+                        <li><a href="../Customer Care/customer.html">Order Tracking</a></li>
+                        <li><a href="../Customer Care/customer.html">Shipping Policy</a></li>
+                        <li><a href="../Customer Care/customer.html">Return Policy</a></li>
+                        <li><a href="../Customer Care/customer.html">Privacy Policy</a></li>
+                    </ul>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="store-locator">
+
+                        <h5>STORE LOCATOR</h5>
+
+                        <p>
+                            Find an Alberto Watch store near you.
+                        </p>
+
+                        <div class="locator-box">
+                            <input type="text" id="storeCity" placeholder="Enter your city">
+
+                            <button onclick="findStore()">
+                                <i class="bi bi-search"></i>
+                            </button>
+                        </div>
+
+                        <button class="find-store-btn" onclick="findStore()">
+                            FIND A STORE
+                        </button>
+
+                    </div>
+                </div>
+
+
+                <div class="col-lg-3 col-md-6">
+
+                    <h4>Newsletter</h4>
+
+                    <p class="newsletter-text">
+                        Subscribe to receive updates
+                        about our latest collections.
+                    </p>
+
+                    <form class="newsletter-form"
+                        onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
+
+                        <input type="email" placeholder="Enter your email" required>
+
+                        <button type="submit">
+                            <i class="bi bi-send-fill"></i>
+                        </button>
+
+                    </form>
+
+                    <div class="contact-info">
+                        <p><i class="bi bi-envelope"></i>
+                            <a href="mailto:" class="contact-email"> info@albertowatch.com</a>
+                        </p>
+
+                        <p><i class="bi bi-telephone"></i>
+                            +92 300 1234567</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <section class="info-ticker ">
+
+                <div class="ticker-content">
+
+                    <div class="ticker-item">
+                        <i class="fa-regular fa-calendar"></i>
+                        <span>Date:</span>
+                        <span id="currentDate">Loading...</span>
+                    </div>
+
+                    <div class="ticker-item">
+                        <i class="fa-regular fa-clock"></i>
+                        <span>Time:</span>
+                        <span id="currentTime">Loading...</span>
+                    </div>
+
+                    <div class="ticker-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Location:</span>
+                        <span id="userLocation">Detecting...</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 Alberto Watch.
+                    All Rights Reserved.
+                </p>
+
+                <p>
+                    Designed with
+                    by Alberto Watch
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+    <script src="../js/script.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
